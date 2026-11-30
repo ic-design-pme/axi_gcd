@@ -1,0 +1,6 @@
+axi_gcd:
+  files: [
+    rtl/axi_gcd_wrapper.sv,
+    rtl/axi_gcd.v,
+    rtl/gcd_core.v,
+  ]
